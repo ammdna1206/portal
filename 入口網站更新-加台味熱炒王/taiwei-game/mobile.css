@@ -1,0 +1,14 @@
+/* 手機直式版面：把雙欄改成單欄，桌機不受影響 */
+@media (max-width: 760px) {
+  main { padding-left: 10px !important; padding-right: 10px !important; }
+  [style*="310px"][style*="grid-template-columns"],
+  [style*="grid-template-columns: 320px"],
+  [style*="grid-template-columns: 1fr 1.15fr"],
+  [style*="grid-template-columns: 1fr 1fr"] { grid-template-columns: minmax(0, 1fr) !important; }
+  [style*="grid-template-columns: repeat(4"] { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  [style*="display: grid"] > * { min-width: 0 !important; }
+  [style*="min-width: 260px"] { min-width: 0 !important; width: 100%; }
+  [style*="max-height: 6"] { max-height: 34vh !important; }
+  button { min-height: 40px; }
+  body { overflow-x: clip; }
+}
